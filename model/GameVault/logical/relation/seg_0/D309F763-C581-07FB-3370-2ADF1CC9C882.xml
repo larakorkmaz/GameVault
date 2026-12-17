@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PUBLISHER_GAME" directorySegmentName="seg_0" id="D309F763-C581-07FB-3370-2ADF1CC9C882">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:36:04 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<sourcePk>C6DA5F8E-AD48-A8AB-C521-F84A552B4474</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>publishes</nameOnSource>
+<nameOnTarget>is published by</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6D39258E-582A-EBE4-0C73-872D0365E156</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>044A9028-8CBC-4A39-483B-1FFC26D68CF9</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

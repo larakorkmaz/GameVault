@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B32098A2-F69F-3505-E461-10376930D9B4" name="CATEGORY">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>16E7D4F6-DD5C-F1A3-CF1D-D544C09DB946</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Category_ID" id="8D131E0C-93FC-84EE-2EB8-E797BFEC34FB">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>CA092ECF-96CC-EBF6-12C9-14437B83871A</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementGenerateTrigger>true</autoIncrementGenerateTrigger>
+<autoIncrementStartWith>1</autoIncrementStartWith>
+<autoIncrementIncrementBy>1</autoIncrementIncrementBy>
+<autoIncrementSequenceName>CATEGORY_SEQ</autoIncrementSequenceName>
+<autoIncrementTriggerName>CATEGORY_BI</autoIncrementTriggerName>
+</Column>
+<Column name="Category_Name" id="42276690-AD05-126A-7870-6DE89BE93DF0">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>40CE47AE-4BA4-D810-6188-37818C70E58E</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F3DA42E9-C2EA-2739-4044-F23E1458DA75" name="CATEGORY_PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>02D79010-A358-948C-2D6B-C27F6A07BC7F</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8D131E0C-93FC-84EE-2EB8-E797BFEC34FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="53633ED5-A66C-67ED-F12E-4777DD0A17C7" name="CATEGORY_CATEGORY_NAME_UN">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>17FE9FDD-F312-6414-25DF-17B05F943ECA</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="42276690-AD05-126A-7870-6DE89BE93DF0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

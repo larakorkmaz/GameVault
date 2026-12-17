@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0F1BD57C-C74F-CF07-9BDC-14944E4CE71F" name="PAYMENT">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:21:30 UTC</createdTime>
+<notes><![CDATA[For SQL implementation: each payment must either settle exactly one order or top up exactly one player's wallet. Require exactly one owner reference. An order can have at most one payment, and a player can make multiple wallet top-ups.]]></notes>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Payment_ID" id="D9588E82-0ED1-82D4-5675-450BA1F1ACE9">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:21:42 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Amount" id="FB32B851-F29A-3464-09B6-8CAE37234CC5">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:21:57 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Payment_Date" id="DB94C542-F741-3D69-1ADE-917D161AA8B5">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:22:21 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Payment_Method" id="9C8C9E37-71B9-8766-3FCC-0BF8BF015434">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:22:42 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Payment_Status" id="4816E3DC-B80E-5ACC-16CC-D90358967231">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:23:05 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Order_ID" id="A6C80A6A-929C-674D-1BC2-43997EF48DEB">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:51:17 UTC</createdTime>
+<generatorID>37892821-322A-6B4E-BA21-1577255104E0</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>1741516D-A9D1-6DD2-4355-0920FD7793F2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="User_ID" id="A3674565-F797-8E10-ECF0-1208C0AE8481">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:51:22 UTC</createdTime>
+<generatorID>FAACE1BF-4198-062B-9E05-C6065AC25048</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>8033B1C2-4DE1-BFD8-EF4C-79EBA9D94C76</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F908119C-211C-187F-CB80-5124F85E4FF1" name="PAYMENT PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:21:54 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D9588E82-0ED1-82D4-5675-450BA1F1ACE9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

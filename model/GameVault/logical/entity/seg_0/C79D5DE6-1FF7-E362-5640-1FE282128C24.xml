@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C79D5DE6-1FF7-E362-5640-1FE282128C24" name="REVIEW">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:24:28 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Review_ID" id="6481577D-E438-7042-4A00-CC7B174A6C30">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:24:40 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Rating" id="BB5ED79D-400D-D89E-77C3-7AEDA0D3CBE4">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:24:55 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Comment_Text" id="6ACDDBC2-898A-748B-AB2A-68A1CB85BC1F">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:25:10 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2000</dataTypeSize>
+<ownDataTypeParameters>2000,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Created_At" id="76C514CF-FCE9-EFAA-9F00-F46EBBBBCA58">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:25:35 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Updated_At" id="9441F8E5-5FDA-2232-EF1D-F98608C35C05">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:25:51 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="User_ID" id="703D7EE6-74EA-FAE9-0868-EE042C57BB7E">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:51:34 UTC</createdTime>
+<generatorID>73087C32-AC16-B731-400B-B96121C09D1B</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<referedAttribute>8033B1C2-4DE1-BFD8-EF4C-79EBA9D94C76</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Game_ID" id="AF1C137A-05C6-1E10-9214-0279ED8B2939">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:51:57 UTC</createdTime>
+<generatorID>ABD902FA-2FB1-0CFA-E2A8-A8CBB24B177E</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<referedAttribute>B68E1C83-84BC-A24B-4C86-2817F8344951</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3E2A8F72-3CA8-A615-9842-130648C751AD" name="REVIEW PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:24:53 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6481577D-E438-7042-4A00-CC7B174A6C30</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="64C24C68-01EF-AB39-3524-7FD0DC5E10EF" name="REVIEW_PLAYER_GAME_UK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:53:46 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<newElementsIDs>73087C32-AC16-B731-400B-B96121C09D1B,ABD902FA-2FB1-0CFA-E2A8-A8CBB24B177E</newElementsIDs>
+<usedAttributes>
+<attributeRef>703D7EE6-74EA-FAE9-0868-EE042C57BB7E</attributeRef>
+<attributeRef>AF1C137A-05C6-1E10-9214-0279ED8B2939</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

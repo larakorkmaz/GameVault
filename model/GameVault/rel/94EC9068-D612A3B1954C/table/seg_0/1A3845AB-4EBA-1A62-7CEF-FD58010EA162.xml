@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1A3845AB-4EBA-1A62-7CEF-FD58010EA162" name="PLAYER">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>C5545942-0562-8656-357D-749AF70A8BAB</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="User_ID" id="6F9A262F-C811-C1B3-32E0-BBFEC8A065F4">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>8033B1C2-4DE1-BFD8-EF4C-79EBA9D94C76</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CCB7A2C6-3BFC-5366-6A7C-8ADDE156525F" referredColumn="02A996C8-780B-0956-BB3D-834703CBD112"/>
+</associations>
+</Column>
+<Column name="Wallet_Balance" id="190D4345-EA83-EC2E-DFA6-6552840F27B3">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>E15E7518-D1DA-8BBF-29A1-C7E6C3D0B433</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<defaultValue>0</defaultValue>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8F2472A3-0C1F-D1F9-1FAC-F01364BC8B35" name="PLAYER_PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>C6DA5F8E-AD48-A8AB-C521-F84A552B4474</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F9A262F-C811-C1B3-32E0-BBFEC8A065F4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D7704FB5-9A16-CE9F-F4E5-4F70E3A901A0" name="PLAYER_USR_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>7CD185AC-2C53-423A-5997-A9BC2667D523</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F9A262F-C811-C1B3-32E0-BBFEC8A065F4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="PLAYER_BALANCE_CHK" directorySegmentName="seg_0" id="BE3BEC1B-7262-8E2D-DB94-14BB657B36F0">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 14:08:41 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<rule><![CDATA[Wallet_Balance >= 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

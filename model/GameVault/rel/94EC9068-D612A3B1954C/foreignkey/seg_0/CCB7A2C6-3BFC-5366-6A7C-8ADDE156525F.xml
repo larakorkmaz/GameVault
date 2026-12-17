@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CCB7A2C6-3BFC-5366-6A7C-8ADDE156525F" containerWithKeyObject="1A3845AB-4EBA-1A62-7CEF-FD58010EA162" localFKIndex="D7704FB5-9A16-CE9F-F4E5-4F70E3A901A0" name="PLAYER_USR_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>7CD185AC-2C53-423A-5997-A9BC2667D523</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<referredTableLongName>USR</referredTableLongName>
+<arc>55D7776B-084B-F0A2-E700-02E30627CAE7</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C0BE561A-D1A7-4F65-B292-6FA89ED8C461</referredTableID>
+<keyObject>5F618E37-928D-CF34-7CDA-5398902C44EE</keyObject>
+<referredKeyID>5F618E37-928D-CF34-7CDA-5398902C44EE</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>User_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

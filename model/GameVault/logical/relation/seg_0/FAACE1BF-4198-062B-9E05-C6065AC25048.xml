@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PLAYER_PAYMENT" directorySegmentName="seg_0" id="FAACE1BF-4198-062B-9E05-C6065AC25048">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:51:22 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<sourcePk>C6DA5F8E-AD48-A8AB-C521-F84A552B4474</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>funds wallet through</nameOnSource>
+<nameOnTarget>tops up the wallet of</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C5545942-0562-8656-357D-749AF70A8BAB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0F1BD57C-C74F-CF07-9BDC-14944E4CE71F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

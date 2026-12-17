@@ -1,0 +1,159 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A05BB0DA-8E40-3E10-9158-176D89B5A4DB" name="FRIENDSHIP">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>35DC2607-63A2-74E0-F425-B3FA0D114FC3</generatorID>
+<notes><![CDATA[For SQL implementation: require different sender and receiver IDs. Enforce uniqueness for the unordered pair of player IDs so a reversed request cannot create a second friendship. Keep the sender and receiver roles for request history.]]></notes>
+<ownerDesignName>GameVault</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Friendship_ID" id="8C6D16C5-4565-2268-4428-C89E40EB7E0A">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>9F9AE27E-A2BC-4974-23FF-D19067C9B9F1</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementGenerateTrigger>true</autoIncrementGenerateTrigger>
+<autoIncrementStartWith>1</autoIncrementStartWith>
+<autoIncrementIncrementBy>1</autoIncrementIncrementBy>
+<autoIncrementSequenceName>FRIENDSHIP_SEQ</autoIncrementSequenceName>
+<autoIncrementTriggerName>FRIENDSHIP_BI</autoIncrementTriggerName>
+</Column>
+<Column name="Status" id="845D3F70-420C-E6AC-F626-1FFE8EE78D39">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>BAFF4ECF-617A-BCF0-A57B-C727AB516F1D</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<defaultValue>'Pending'</defaultValue>
+</Column>
+<Column name="Request_Date" id="BA7F8FFE-1648-9E46-4089-709DE9DCC9EC">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>355228A0-6699-B21B-4A0C-022FDA3A11D2</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+</Column>
+<Column name="Accepted_Date" id="6175C352-204F-777D-2BF1-746ABB389FC9">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>59BF2B3E-3DF1-2BFF-DEF2-4B9A1A1C3A7D</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Sender_ID" id="591EEC05-3786-9178-C259-A53EE2B1ADCD">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>EF9CB80F-97F1-A2AC-DBC8-3040E9EA1CA8</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D08A0C5-6AB9-2CE3-DDBC-F5656B8258D9" referredColumn="6F9A262F-C811-C1B3-32E0-BBFEC8A065F4"/>
+</associations>
+</Column>
+<Column name="Receiver_ID" id="93A1615B-A46C-378B-A69F-BB98D651C557">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>E5F5795B-2D5A-58C0-DB7C-6802EA9239EA</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6FFE0846-06AB-4521-2D8A-099BD555BC53" referredColumn="6F9A262F-C811-C1B3-32E0-BBFEC8A065F4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6EDE73EF-0D28-46E1-5E88-D8F4D9FB036F" name="FRIENDSHIP_PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>C7CC9394-EAFB-4F95-56CC-C77064F30134</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8C6D16C5-4565-2268-4428-C89E40EB7E0A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9BD45B53-DA3C-8902-93C5-7AF617517AEE" name="FRIENDSHIP_SENDER_RECEIVER_UN">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>EA363E9B-E766-6811-2CF0-4F716B7B83F4</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="591EEC05-3786-9178-C259-A53EE2B1ADCD"/>
+<colUsage columnID="93A1615B-A46C-378B-A69F-BB98D651C557"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="65D9C768-A1D5-1BF2-A267-27E77C2DFE97" name="FRIENDSHIP_PLAYER_RECEIVER_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>B11B0133-6512-EB9B-6865-9C513269E2CC</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="93A1615B-A46C-378B-A69F-BB98D651C557"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DE9E9CD6-48BC-3B4D-B91E-CEEA160A3AF5" name="FRIENDSHIP_PLAYER_SENDER_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>0C819410-85B2-8D9E-1298-B2FEA9969422</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="591EEC05-3786-9178-C259-A53EE2B1ADCD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="FRIENDSHIP_SELF_CHK" directorySegmentName="seg_0" id="474E0D4E-8747-244D-33D3-06103349B3CB">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 14:07:32 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<rule><![CDATA[Sender_ID <> Receiver_ID]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="FRIENDSHIP_STATUS_CHK" directorySegmentName="seg_0" id="BEC663E0-1A41-98CE-C3E5-20F9DA5EEF4D">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 14:11:15 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<rule><![CDATA[Status IN ('Pending', 'Accepted', 'Rejected')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

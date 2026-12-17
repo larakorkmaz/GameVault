@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="GameVault" id="9BD3E8AC-975B-287F-ECA0-8070BB37F616" version="3.5">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-07 12:24:45 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>9BD3E8AC-975B-287F-ECA0-8070BB37F616</designId>
+</OSDM_Design>

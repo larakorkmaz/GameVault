@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="74B70D7D-DEE9-3A05-8F90-38F861F15115" name="PRICE_HISTORY">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>23166CE5-A81B-E39B-A7D5-9DA308C4B65E</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Price_History_ID" id="171A59AE-15B2-EEEC-663F-20C3F2B1B5C2">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>BF301EB7-D6D3-905D-7577-DF9B1616DD2C</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementGenerateTrigger>true</autoIncrementGenerateTrigger>
+<autoIncrementStartWith>1</autoIncrementStartWith>
+<autoIncrementIncrementBy>1</autoIncrementIncrementBy>
+<autoIncrementSequenceName>PRICE_HISTORY_SEQ</autoIncrementSequenceName>
+<autoIncrementTriggerName>PRICE_HISTORY_BI</autoIncrementTriggerName>
+</Column>
+<Column name="Price" id="DA8AB4A0-E9A6-266B-2FA9-128D2A568FAC">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>C29B4FE9-A664-2F19-5AD8-B28C1B92E3DD</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Valid_From" id="CC9EE4D3-FC77-5A86-A567-C1AC2E80CE38">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>531091D3-0801-A2A9-AC86-298BDE70D68E</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+</Column>
+<Column name="Game_ID" id="EAEED448-D2A9-F7F0-E387-36AB8F6CB0EA">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>D0071B2E-EC9B-B3FB-1BE0-C0166D1FB3CB</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5CE4D63E-D9B3-CABF-0BB1-A10AD635B111" referredColumn="952F3EE2-FB4A-06DC-6CD5-236981A84A46"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A8D8B071-0508-CAD1-5185-3AED093E617E" name="PRICE_HISTORY_PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>CA07A920-1817-CD66-D381-20C76C8DBA80</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="171A59AE-15B2-EEEC-663F-20C3F2B1B5C2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="64184DDF-6ACA-0A9E-8A88-44AA9E301457" name="PRICE_HISTORY_GAME_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>40ED1951-24E5-3CCB-C364-C8EE880ECF25</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EAEED448-D2A9-F7F0-E387-36AB8F6CB0EA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="PRICE_HISTORY_PRICE_CHK" directorySegmentName="seg_0" id="AC14E72C-B11C-FCD7-B49B-A797C93EE92E">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 14:10:49 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<rule><![CDATA[Price >= 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

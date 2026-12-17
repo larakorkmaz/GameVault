@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E4B15FE4-FD42-28BC-1F41-AE330A05F2B9" name="ORDER_ITEM">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:20:02 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Item_ID" id="C8E7D631-243C-A1E0-EAA4-D858D868C5B4">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:20:17 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Unit_Price" id="87874EAF-B876-F7BA-7F55-26C432CB5C73">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:20:36 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Order_ID" id="85B17EEF-EC0A-1BA0-9B7E-36F649ACFB42">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:49:16 UTC</createdTime>
+<generatorID>841EDFEA-16CA-E1C0-7A86-BA0252F14F2A</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<referedAttribute>1741516D-A9D1-6DD2-4355-0920FD7793F2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Game_ID" id="B03F7A42-5AA1-9DD7-809F-7B2CA2C678B3">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:50:53 UTC</createdTime>
+<generatorID>93BB2B36-BDC5-9259-83FF-286A7F85B22F</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<referedAttribute>B68E1C83-84BC-A24B-4C86-2817F8344951</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9B3EB427-8AC5-AF3D-963D-7358130C3403" name="ORDER_ITEM PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:20:34 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>C8E7D631-243C-A1E0-EAA4-D858D868C5B4,841EDFEA-16CA-E1C0-7A86-BA0252F14F2A</newElementsIDs>
+<usedAttributes>
+<attributeRef>C8E7D631-243C-A1E0-EAA4-D858D868C5B4</attributeRef>
+<attributeRef>85B17EEF-EC0A-1BA0-9B7E-36F649ACFB42</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="9DC3D5D4-01E7-DCC7-82DE-023417EA1200" name="ORDER_ITEM_ORDER_GAME_UK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:53:10 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<newElementsIDs>841EDFEA-16CA-E1C0-7A86-BA0252F14F2A,93BB2B36-BDC5-9259-83FF-286A7F85B22F</newElementsIDs>
+<usedAttributes>
+<attributeRef>85B17EEF-EC0A-1BA0-9B7E-36F649ACFB42</attributeRef>
+<attributeRef>B03F7A42-5AA1-9DD7-809F-7B2CA2C678B3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

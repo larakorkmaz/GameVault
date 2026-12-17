@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F6468A60-EE19-3D8C-72E4-1DC8EA565472" name="ORDERS">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>4A596C4A-D0FA-1831-CDDA-D410C0B42BD7</generatorID>
+<notes><![CDATA[For SQL implementation: enforce that each committed order has at least one order item. Reject removal of the last item unless the order is also deleted in the same transaction. Once placed, an order keeps its original player.]]></notes>
+<ownerDesignName>GameVault</ownerDesignName>
+<ordsAlias>order</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Order_ID" id="7300356C-E107-21B9-0D02-1512E18E1A42">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>1741516D-A9D1-6DD2-4355-0920FD7793F2</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementGenerateTrigger>true</autoIncrementGenerateTrigger>
+<autoIncrementStartWith>1</autoIncrementStartWith>
+<autoIncrementIncrementBy>1</autoIncrementIncrementBy>
+<autoIncrementSequenceName>ORDERS_SEQ</autoIncrementSequenceName>
+<autoIncrementTriggerName>ORDERS_BI</autoIncrementTriggerName>
+</Column>
+<Column name="Order_Date" id="AB0E768A-D019-EA60-F548-15CF89EF60A8">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>9B49DD3F-A740-4490-7B56-67F42468B84A</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+</Column>
+<Column name="Total_Amount" id="DACD1E6E-54E5-03CA-2B59-FC493AD50CEE">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>B1192428-E8C9-F79B-9F90-FCC76841033D</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Order_Status" id="3E81E9FE-D7F0-B120-DC89-0965C9E09154">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>B706EF74-76D6-EF62-7FD2-CAC0380710CD</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<defaultValue>'Pending'</defaultValue>
+</Column>
+<Column name="Player_ID" id="070E1F6B-B8CA-D9AF-1888-B0C3B82B79A8">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>0898C38B-C501-A717-37AB-2223A3B82826</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E157DFEE-7705-7100-20B9-2BF9B8DA9C4D" referredColumn="6F9A262F-C811-C1B3-32E0-BBFEC8A065F4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="69E2EB7B-A329-328C-6C53-0AD016524E32" name="ORDERS_PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>0151B784-E5A6-BD5D-45EC-578A95F3166D</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7300356C-E107-21B9-0D02-1512E18E1A42"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="193AE83C-EC33-93BE-17AF-19F47281281D" name="ORDERS_PLAYER_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>09D97D6C-559B-B6B9-95B7-13FBE96669C2</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="070E1F6B-B8CA-D9AF-1888-B0C3B82B79A8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="41B26C34-EFC6-42B5-84FF-623F60EDF44A" name="ORDERS_PLAYER_ID_ORDER_DATE_IX"><ownerDesignName>GameVault</ownerDesignName><indexState>Plain Index</indexState><indexColumnUsage><colUsage columnID="070E1F6B-B8CA-D9AF-1888-B0C3B82B79A8" /><colUsage columnID="AB0E768A-D019-EA60-F548-15CF89EF60A8" /></indexColumnUsage></ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ORDERS_TOTAL_CHK" directorySegmentName="seg_0" id="D11515FD-6633-E1E7-A92D-41F9C172D6EE">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 14:09:00 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<rule><![CDATA[Total_Amount >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ORDERS_STATUS_CHK" directorySegmentName="seg_0" id="646E7971-0BDF-B0EF-7882-C9BBD04A05C5">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 14:11:35 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<rule><![CDATA[Order_Status IN ('Pending', 'Completed', 'Cancelled')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

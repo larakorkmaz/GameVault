@@ -1,0 +1,12 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="907B0E9C-BE7D-F8C3-F55D-94A0B0165060" name="PAYMENT_ARC">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<mandatory>false</mandatory>
+<table>EA578D2E-8DAE-6897-8688-24C17ED1E1B0</table>
+<fkeys>
+<fkeyID>6C9743E1-7F19-1687-7BDE-3BC9A1C3B65E</fkeyID>
+<fkeyID>7FDADF71-F91E-3EFC-F8E0-C0663B6D7080</fkeyID>
+</fkeys>
+</FKArc>

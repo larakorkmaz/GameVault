@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<cwd_glossary name="GameVault Glossary" description="Naming standards and terminology for the GameVault database." id="7A7D6D40-FAA8-705D-C974-8577D662CD21" unique_abbreviations="true" separator_type="Character" mw_separator="_" >
+
+   <glossaryWord name="Identifier" plural="Identifiers" abbreviation="ID" alt_abbreviation="" class_word="true" id="02715FEB-767A-62F1-61DB-8C5A6B85AD05" import_id="" description="Unique identifier of a record" />
+   <glossaryWord name="Key" plural="Keys" abbreviation="KEY" alt_abbreviation="" class_word="true" id="EBB3191D-6979-6193-F077-5E30940F4E58" import_id="" description="Attribute or attribute set used to identify or reference a row" />
+   <glossaryWord name="Accepted" plural="" abbreviation="ACCEPTED" alt_abbreviation="" class_word="true" id="1977B8C2-234C-ACE2-268E-4D883F37CE39" import_id="" description="Marks acceptance of a friendship request" />
+   <glossaryWord name="Active" plural="" abbreviation="ACTIVE" alt_abbreviation="" class_word="true" id="274A10CE-401C-8BC0-EBB6-207EF4E13738" import_id="" description="Indicates current availability" />
+   <glossaryWord name="Amount" plural="Amounts" abbreviation="AMOUNT" alt_abbreviation="" class_word="true" id="E349C082-4238-3FA8-525D-0EBCCA6CB233" import_id="" description="Monetary value of a transaction or total" />
+   <glossaryWord name="Arc" plural="Arcs" abbreviation="ARC" alt_abbreviation="" class_word="true" id="91E30A9B-6C85-04E0-E6D3-6BA526622572" import_id="" description="Group of mutually exclusive relationships" />
+   <glossaryWord name="At" plural="" abbreviation="AT" alt_abbreviation="" class_word="true" id="45131198-B1F0-C46C-FF5F-3C60B7F1053D" import_id="" description="Indicates the time of a record event" />
+   <glossaryWord name="Balance" plural="Balances" abbreviation="BALANCE" alt_abbreviation="" class_word="true" id="D5CE778C-9FD0-AB5A-7FE3-56E469A908A5" import_id="" description="Amount currently held in a wallet" />
+   <glossaryWord name="Category" plural="Categories" abbreviation="CATEGORY" alt_abbreviation="" primary_word="true" id="6E75721A-27D0-A16D-AFBE-66321F9F34B4" import_id="" description="Grouping used to classify games" />
+   <glossaryWord name="Check" plural="Checks" abbreviation="CHK" alt_abbreviation="" class_word="true" id="BEADDFFA-505B-07E2-056A-D8A76457F1F3" import_id="" description="Constraint requiring a row to satisfy a condition" />
+   <glossaryWord name="Comment" plural="Comments" abbreviation="COMMENT" alt_abbreviation="" class_word="true" id="50A93C39-AC9F-8287-433A-83FDFF232E69" import_id="" description="Written feedback submitted by a reviewer" />
+   <glossaryWord name="Created" plural="" abbreviation="CREATED" alt_abbreviation="" class_word="true" id="F3A1037B-229B-73F0-4D80-6529E4E3642D" import_id="" description="Marks the creation event for a record" />
+   <glossaryWord name="Date" plural="Dates" abbreviation="DATE" alt_abbreviation="" class_word="true" id="857FDACD-CB88-7981-02DC-7C6307D2D614" import_id="" description="Calendar date associated with an event" />
+   <glossaryWord name="Description" plural="Descriptions" abbreviation="DESCRIPTION" alt_abbreviation="" class_word="true" id="B7260A0D-4A4B-4289-96BA-370D55E4E0A5" import_id="" description="Text describing a game or publisher" />
+   <glossaryWord name="Email" plural="Emails" abbreviation="EMAIL" alt_abbreviation="" class_word="true" id="6EE1BB28-4FC3-EB61-2842-7E8E6F09B520" import_id="" description="Electronic mail address for an account" />
+   <glossaryWord name="FKArc" plural="FKArcs" abbreviation="FKARC" alt_abbreviation="" class_word="true" id="AA580077-F164-704D-4A96-6826243A0CC1" import_id="" description="Legacy label for an exclusive foreign-key group" />
+   <glossaryWord name="Foreign_Key" plural="Foreign Keys" abbreviation="FK" alt_abbreviation="" class_word="true" id="5741C480-B305-1C43-B7F7-EDACCF138800" import_id="" description="Constraint that references a key in another table" />
+   <glossaryWord name="Friendship" plural="Friendships" abbreviation="FRIENDSHIP" alt_abbreviation="" primary_word="true" id="BD27F3FE-599B-A09B-1081-002066BD253B" import_id="" description="Connection requested between two players" />
+   <glossaryWord name="From" plural="" abbreviation="FROM" alt_abbreviation="" class_word="true" id="10FFCB86-227D-9F9D-137F-16C4E6930639" import_id="" description="Marks the start of an effective period" />
+   <glossaryWord name="Game" plural="Games" abbreviation="GAME" alt_abbreviation="" primary_word="true" id="934466A2-9B63-15D4-543E-2053B31D705E" import_id="" description="Title available from the GameVault catalog" />
+   <glossaryWord name="Hash" plural="Hashes" abbreviation="HASH" alt_abbreviation="" class_word="true" id="1601F4C8-4193-C46A-C497-6441B14BDC35" import_id="" description="One-way digest of a value" />
+   <glossaryWord name="History" plural="Histories" abbreviation="HISTORY" alt_abbreviation="" class_word="true" id="1F999260-5644-A28A-732B-A1ED664ECCAB" import_id="" description="Record of changes over time" />
+   <glossaryWord name="Is" plural="" abbreviation="IS" alt_abbreviation="" class_word="true" id="B7C82062-7596-5595-152D-0216B705C227" import_id="" description="Introduces a Boolean flag" />
+   <glossaryWord name="Item" plural="Items" abbreviation="ITEM" alt_abbreviation="" primary_word="true" id="9C42660E-0DBF-A00E-F2C4-94B1537B574D" import_id="" description="Game line within an order" />
+   <glossaryWord name="Method" plural="Methods" abbreviation="METHOD" alt_abbreviation="" class_word="true" id="6CB6752A-65B3-7F1C-AA63-205892815C46" import_id="" description="Means used to make a payment" />
+   <glossaryWord name="Name" plural="Names" abbreviation="NAME" alt_abbreviation="" class_word="true" id="3BD05122-01A9-A882-F931-71C2EA99DDF9" import_id="" description="Text used to identify or display an entity" />
+   <glossaryWord name="Order" plural="Orders" abbreviation="ORDER" alt_abbreviation="" primary_word="true" id="3D8A6AE8-1E57-9901-C14B-AABA6173C53C" import_id="" description="Purchase placed by a player" />
+   <glossaryWord name="Password" plural="Passwords" abbreviation="PASSWORD" alt_abbreviation="" class_word="true" id="353BD5CB-7F1A-4F05-7063-647DEF254D99" import_id="" description="Secret used to authenticate an account" />
+   <glossaryWord name="Payment" plural="Payments" abbreviation="PAYMENT" alt_abbreviation="" primary_word="true" id="75D036F9-2ABA-E342-336B-8ED554096DFB" import_id="" description="Funds used to settle an order or top up a wallet" />
+   <glossaryWord name="Player" plural="Players" abbreviation="PLAYER" alt_abbreviation="" primary_word="true" id="C3700D43-851F-F095-1B9F-45C2DF0709DD" import_id="" description="User who plays games and places orders" />
+   <glossaryWord name="Price" plural="Prices" abbreviation="PRICE" alt_abbreviation="" class_word="true" id="810B4DEE-7DE6-182D-1CF8-5EE87816A7AC" import_id="" description="Monetary charge for a game or order item" />
+   <glossaryWord name="Primary_Key" plural="Primary Keys" abbreviation="PK" alt_abbreviation="" class_word="true" id="B46304B1-0169-AFFC-733C-B7893315EF80" import_id="" description="Constraint that uniquely identifies a row" />
+   <glossaryWord name="Publisher" plural="Publishers" abbreviation="PUBLISHER" alt_abbreviation="" primary_word="true" id="CF598A34-162E-B7AF-710D-F4829A2FD7C0" import_id="" description="User or organization that publishes games" />
+   <glossaryWord name="Rating" plural="Ratings" abbreviation="RATING" alt_abbreviation="" class_word="true" id="2BBE7239-4D7B-71DF-3A0E-EFC1F8EFAC0E" import_id="" description="Score assigned to a game in a review" />
+   <glossaryWord name="Release" plural="Releases" abbreviation="RELEASE" alt_abbreviation="" class_word="true" id="14D38244-9AAD-814B-93F5-854B680CE043" import_id="" description="Event when a game becomes available" />
+   <glossaryWord name="Request" plural="Requests" abbreviation="REQUEST" alt_abbreviation="" class_word="true" id="C131A2D4-0CC4-A4EC-F5F2-96881B2FC5B1" import_id="" description="Invitation sent to another player" />
+   <glossaryWord name="Review" plural="Reviews" abbreviation="REVIEW" alt_abbreviation="" primary_word="true" id="40107EAF-DDBD-A300-F62F-36500E898780" import_id="" description="Player feedback on a game" />
+   <glossaryWord name="Self" plural="" abbreviation="SELF" alt_abbreviation="" class_word="true" id="2084E114-2098-A075-62A9-8A6D73B71F21" import_id="" description="Indicates that two roles refer to the same player" />
+   <glossaryWord name="Status" plural="Statuses" abbreviation="STATUS" alt_abbreviation="" class_word="true" id="A239C680-15BF-E1E9-6B39-B1DC9E0A077D" import_id="" description="Current state of a record or process" />
+   <glossaryWord name="Text" plural="" abbreviation="TEXT" alt_abbreviation="" class_word="true" id="AC23B439-2645-BF30-698A-0B9189157501" import_id="" description="Textual content stored with a record" />
+   <glossaryWord name="Title" plural="Titles" abbreviation="TITLE" alt_abbreviation="" class_word="true" id="E3F7190C-BEF9-B57C-D5F9-183EDAE3DE11" import_id="" description="Display title of a game" />
+   <glossaryWord name="Total" plural="Totals" abbreviation="TOTAL" alt_abbreviation="" class_word="true" id="0E05724E-E38A-16BC-80DC-1F8930158A0F" import_id="" description="Combined value of an order" />
+   <glossaryWord name="Unique" plural="" abbreviation="UN" alt_abbreviation="" class_word="true" id="6B21BE6B-AE66-B1FD-7B25-58F79FC2E1CA" import_id="" description="Constraint preventing duplicate values or combinations" />
+   <glossaryWord name="Unit" plural="Units" abbreviation="UNIT" alt_abbreviation="" class_word="true" id="8B28DC1F-DE5B-A10D-4FC4-01B69D58FB5B" import_id="" description="One unit used to calculate a line price" />
+   <glossaryWord name="Updated" plural="" abbreviation="UPDATED" alt_abbreviation="" class_word="true" id="D8E01575-EA29-B4D1-DFE7-808891A15797" import_id="" description="Marks the most recent edit to a record" />
+   <glossaryWord name="User" plural="Users" abbreviation="USR" alt_abbreviation="" primary_word="true" id="921CA914-B032-3D37-F26E-7737CC4D7772" import_id="" description="Account registered with GameVault" />
+   <glossaryWord name="Username" plural="Usernames" abbreviation="USERNAME" alt_abbreviation="" class_word="true" id="15135C4B-9554-5BE0-F417-E6A07CF249EF" import_id="" description="Name used to identify an account at sign-in" />
+   <glossaryWord name="Valid" plural="" abbreviation="VALID" alt_abbreviation="" class_word="true" id="825DF136-BAE1-EA91-2CD5-DD06CED80C5E" import_id="" description="Indicates when a value is in effect" />
+   <glossaryWord name="Wallet" plural="Wallets" abbreviation="WALLET" alt_abbreviation="" class_word="true" id="9C2C8284-ABFA-CBA8-2810-0BC79B30345B" import_id="" description="Player account for stored funds" />
+   <glossaryWord name="Website" plural="Websites" abbreviation="WEBSITE" alt_abbreviation="" class_word="true" id="CCB5CD61-AC82-1C8F-C1DE-6BA4DA4099FB" import_id="" description="Web address for a publisher" />
+
+<glossaryWord name="Index" plural="" abbreviation="IX" alt_abbreviation="" class_word="true" id="51FA9D55-E315-4DD2-8B65-D142F859DB39" import_id="" description="Search index independent of a key constraint" />
+<glossaryWord name="Sequence" plural="" abbreviation="SEQ" alt_abbreviation="" class_word="true" id="6EB84294-85D7-4658-9725-F23FD640C96A" import_id="" description="Generator of numeric identifiers" />
+<glossaryWord name="Before_Insert" plural="" abbreviation="BI" alt_abbreviation="" class_word="true" id="6FFEF301-C811-4E95-A5C1-BE1234E51383" import_id="" description="Trigger that supplies an identifier before insertion" />
+<glossaryWord name="Sender" plural="" abbreviation="SENDER" alt_abbreviation="" class_word="true" id="062FA2EF-AF78-428F-8213-57B5FBFC5648" import_id="" description="Player who initiates a friendship request" />
+<glossaryWord name="Receiver" plural="" abbreviation="RECEIVER" alt_abbreviation="" class_word="true" id="987E2561-7798-4F30-B066-6A50EBE55D86" import_id="" description="Player who receives a friendship request" />
+</cwd_glossary>

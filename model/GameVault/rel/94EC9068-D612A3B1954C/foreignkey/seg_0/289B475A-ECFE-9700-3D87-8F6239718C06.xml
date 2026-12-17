@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="289B475A-ECFE-9700-3D87-8F6239718C06" containerWithKeyObject="5C7FC917-A283-7A1E-A4EF-537FC458B1C2" localFKIndex="B68154F5-29BF-41DE-BB58-7F6054689BEF" name="GAME_PUBLISHER_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>D309F763-C581-07FB-3370-2ADF1CC9C882</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<referredTableLongName>PUBLISHER</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B3517C1B-0C69-06EB-6150-FCEC319F2470</referredTableID>
+<keyObject>E9EBB67D-7923-5095-4561-3042D67FFCD4</keyObject>
+<referredKeyID>E9EBB67D-7923-5095-4561-3042D67FFCD4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>User_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

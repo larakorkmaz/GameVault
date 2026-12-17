@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PLAYER_FRIENDSHIP_RECEIVER" directorySegmentName="seg_0" id="B11B0133-6512-EB9B-6865-9C513269E2CC">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 12:52:20 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<sourcePk>C6DA5F8E-AD48-A8AB-C521-F84A552B4474</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>receives</nameOnSource>
+<nameOnTarget>is addressed to</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C5545942-0562-8656-357D-749AF70A8BAB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>35DC2607-63A2-74E0-F425-B3FA0D114FC3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

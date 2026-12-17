@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7FDADF71-F91E-3EFC-F8E0-C0663B6D7080" containerWithKeyObject="EA578D2E-8DAE-6897-8688-24C17ED1E1B0" localFKIndex="037FB771-1FF0-8587-472E-F0127E45C10A" name="PAYMENT_ORDERS_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>37892821-322A-6B4E-BA21-1577255104E0</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<referredTableLongName>ORDERS</referredTableLongName>
+<arc>907B0E9C-BE7D-F8C3-F55D-94A0B0165060</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F6468A60-EE19-3D8C-72E4-1DC8EA565472</referredTableID>
+<keyObject>69E2EB7B-A329-328C-6C53-0AD016524E32</keyObject>
+<referredKeyID>69E2EB7B-A329-328C-6C53-0AD016524E32</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>Order_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

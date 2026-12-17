@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="AE80A6E3-A291-6488-D33F-A04B150D28F4" name="PAYMENT_ARC">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:11:24 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<engineerTo>
+<item key="94EC9068-E539-7839-C9E2-D612A3B1954C" value="true"/>
+</engineerTo>
+<entity>0F1BD57C-C74F-CF07-9BDC-14944E4CE71F</entity>
+<relations>
+<relationID>FAACE1BF-4198-062B-9E05-C6065AC25048</relationID>
+<relationID>37892821-322A-6B4E-BA21-1577255104E0</relationID>
+</relations>
+</Arc>

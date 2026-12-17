@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10091e" />
+    <title>GameVault</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a href="#store" class="brand" aria-label="GameVault home">
+          <svg viewBox="0 0 40 40" width="37" height="37" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M20 1 37 10.5 30.8 14 20 8 9 14v12l11 6 11-6v-4l-9 5v-7l15-8v17L20 39 3 29.5v-19Z"
+            />
+            <path fill="currentColor" d="m12 16 6 3.5v8L12 24Z" /></svg
+          >GameVault
+        </a>
+        <nav>
+          <a href="#store"><i data-icon="store"></i>Store</a>
+          <a href="#library"><i data-icon="library"></i>Library</a>
+          <a href="#orders"><i data-icon="history"></i>Orders</a>
+          <a href="#friends"><i data-icon="friends"></i>Friends</a>
+        </nav>
+        <div id="account"></div>
+      </div>
+    </header>
+    <main class="wrap" id="main"><p class="muted">Loading GameVault…</p></main>
+    <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

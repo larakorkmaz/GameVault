@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7E37A147-90B3-5E1C-9DDB-C0C81756245C" name="ORDER_ITEM">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>E4B15FE4-FD42-28BC-1F41-AE330A05F2B9</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Item_ID" id="3F8E8950-81B5-4F48-B20C-411C9395AA41">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>C8E7D631-243C-A1E0-EAA4-D858D868C5B4</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementGenerateTrigger>true</autoIncrementGenerateTrigger>
+<autoIncrementStartWith>1</autoIncrementStartWith>
+<autoIncrementIncrementBy>1</autoIncrementIncrementBy>
+<autoIncrementSequenceName>ORDER_ITEM_SEQ</autoIncrementSequenceName>
+<autoIncrementTriggerName>ORDER_ITEM_BI</autoIncrementTriggerName>
+</Column>
+<Column name="Unit_Price" id="A6DA3A37-2182-C806-949B-216F825E8E07">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>87874EAF-B876-F7BA-7F55-26C432CB5C73</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Order_ID" id="78DDADFF-1E6E-7CCA-ED2F-DD5529AC3D9C">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>85B17EEF-EC0A-1BA0-9B7E-36F649ACFB42</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="ED4885A4-7021-0504-A9D7-A52FD503D12E" referredColumn="7300356C-E107-21B9-0D02-1512E18E1A42"/>
+</associations>
+</Column>
+<Column name="Game_ID" id="64D3DDEB-6BD0-6648-E53F-5346D4275E25">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>B03F7A42-5AA1-9DD7-809F-7B2CA2C678B3</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="22DE4DB9-092E-6C99-3EB4-38C4C8EEC8ED" referredColumn="952F3EE2-FB4A-06DC-6CD5-236981A84A46"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6D2BF0EF-75EB-0267-7254-80B84E25F485" name="ORDER_ITEM_PK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>9B3EB427-8AC5-AF3D-963D-7358130C3403</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3F8E8950-81B5-4F48-B20C-411C9395AA41"/>
+<colUsage columnID="78DDADFF-1E6E-7CCA-ED2F-DD5529AC3D9C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="23FF211B-C235-3EFA-DA84-99F0D663F0E6" name="ORDER_ITEM_ORDER_ID_GAME_ID_UN">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>9DC3D5D4-01E7-DCC7-82DE-023417EA1200</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="78DDADFF-1E6E-7CCA-ED2F-DD5529AC3D9C"/>
+<colUsage columnID="64D3DDEB-6BD0-6648-E53F-5346D4275E25"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DE4BC72C-D00B-3106-7B31-357D44A55719" name="ORDER_ITEM_GAME_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>93BB2B36-BDC5-9259-83FF-286A7F85B22F</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="64D3DDEB-6BD0-6648-E53F-5346D4275E25"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5B1D8CA1-D8DE-73D2-4E32-D27A27DE95F4" name="ORDER_ITEM_ORDERS_FK">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 13:59:47 UTC</createdTime>
+<generatorID>841EDFEA-16CA-E1C0-7A86-BA0252F14F2A</generatorID>
+<ownerDesignName>GameVault</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="78DDADFF-1E6E-7CCA-ED2F-DD5529AC3D9C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ORDER_ITEM_PRICE_CHK" directorySegmentName="seg_0" id="5734E071-F11D-984D-4188-8489BB2AAB2A">
+<createdBy>korkm</createdBy>
+<createdTime>2026-12-08 14:09:33 UTC</createdTime>
+<ownerDesignName>GameVault</ownerDesignName>
+<rule><![CDATA[Unit_Price >= 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>
