@@ -11,7 +11,11 @@
 *.wallet
 wallet/
 *credentials*
-*secret*
+secrets/
+.secret*
+*.secret
+secrets.*
+*_secrets.*
 *.clixml
 GAMEVAULT_APP.xml
 demo-codes/
