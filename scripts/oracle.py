@@ -155,7 +155,14 @@ def install():
     )
     for path in FILES[:6]:
         print("Installing", path.name, flush=True)
-        sql("gamevault", path.read_text(encoding="utf-8-sig"))
+        script = path.read_text(encoding="utf-8-sig")
+        if path.name == "06_security.sql":
+            # The administrator block is already handled above. Preserve the
+            # original owner-only execution order for the automated install.
+            _, marker, script = script.partition("-- BEGIN OWNER GRANTS")
+            if not marker:
+                raise SystemExit("Missing owner-grants section in 06_security.sql.")
+        sql("gamevault", script)
     verify()
     (CONFIG / "installed").touch()
 
